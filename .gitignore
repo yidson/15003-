@@ -1,0 +1,13 @@
+# 编译产物
+build/
+devel/
+install/
+logs/
+
+# 编辑器
+.vscode/
+*.swp
+.DS_Store
+
+# 运行产物
+*.bag
